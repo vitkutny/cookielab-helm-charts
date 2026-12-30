@@ -3834,9 +3834,6 @@
               },
               "schedule": {
                 "type": "null"
-              },
-              "keda": {
-                "type": "null"
               }
             },
             "required": [
@@ -3867,9 +3864,6 @@
                 "const": "http-internal"
               },
               "schedule": {
-                "type": "null"
-              },
-              "keda": {
                 "type": "null"
               }
             },
